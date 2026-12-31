@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>OSINT Live: World Conflict Map</title>
+<meta name="claude:search" content="Landing page for OSINT Live, an iPhone app that shows the world’s conflicts on a 3D globe. Visitors read what the app does and join a waiting list by email. Near-black page with a large satellite globe, war zones in red and cream type.">
+<meta name="description" content="A 3D globe of the world’s conflicts, with the sources behind each event. Join the waiting list for the iPhone app.">
+<meta property="og:title" content="OSINT Live: World Conflict Map">
+<meta property="og:description" content="A 3D globe of the world’s conflicts, with the sources behind each event. Join the waiting list for the iPhone app.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://joshuajglass.github.io/osint-live-data/">
+<meta property="og:image" content="https://joshuajglass.github.io/osint-live-data/site/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="site/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#060607">
+<link rel="icon" href="site/icon-180.png">
+<link rel="apple-touch-icon" href="site/icon-180.png">
+<link rel="stylesheet" href="site/style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap"><a class="brand" href="./"><svg viewBox="130 150 745 745" aria-hidden="true"><defs><mask id="cut"><rect x="100" y="100" width="800" height="800" fill="#fff"/><rect x="568" y="176" width="280" height="280" rx="30" transform="rotate(45 708 316)" fill="#000"/></mask></defs><g fill="none" stroke="#f3efe4" stroke-width="46" mask="url(#cut)"><circle cx="480" cy="544" r="320"/><ellipse cx="480" cy="544" rx="140.5" ry="320"/><path d="M160 544h640"/></g><rect x="592" y="200" width="232" height="232" rx="20" transform="rotate(45 708 316)" fill="#d9372e"/></svg>OSINT Live</a></div>
+  <div class="wrap copy">
+    <h1>See where the world is at war.</h1>
+    <p class="lead">OSINT Live puts today’s conflicts on a 3D globe and shows you who reported each event. Coming to iPhone.</p>
+    <form id="join" method="post" novalidate>
+      <label for="email">Your email</label>
+      <div class="row">
+        <input id="email" name="email_address" type="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" placeholder="name@example.com" required aria-describedby="msg promise">
+        <button class="btn">Join the waiting list</button>
+      </div>
+      <div class="trap" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off" aria-label="Leave this empty"></div>
+      <p id="msg" role="status"></p>
+      <p class="small" id="promise">We’ll only email you about the launch. <a href="privacy.html">Privacy</a></p>
+    </form>
+  </div>
+  <img class="globe" src="site/globe-900.webp" srcset="site/globe-900.webp 900w, site/globe-1500.webp 1500w" sizes="(min-width:860px) 62vw, 126vw" width="1500" height="1500" alt="The app’s globe at night over Africa, Europe and Asia, with countries at war in red.">
+</header>
+
+<main class="what">
+  <div class="wrap">
+    <section class="item">
+      <div><h2>Every country, marked</h2><p>Red is at war. Orange is indirectly involved. Tap a country to read why it’s marked that way.</p></div>
+      <div class="pic"><img src="site/status.webp" width="1179" height="455" loading="lazy" alt="App screen: 24 countries at war, 65 indirectly involved, 11 neutral and 97 others."></div>
+    </section>
+    <section class="item">
+      <div><h2>Check who reported it</h2><p>Each event names its publishers and counts them, so you can tell a single claim from a story several newsrooms carry. You can get an alert when three or more report a new event.</p></div>
+      <div class="pic"><img src="site/sources.webp" width="1080" height="650" loading="lazy" alt="App screen: an event in Riyadh marked as reported by 4 sources, with each publisher named."></div>
+    </section>
+    <section class="item">
+      <div><h2>See the ground they’re fighting over</h2><p>Turn on the terrain map for mountains, rivers and passes, with short notes on how each one affects an army.</p></div>
+      <div class="pic"><img src="site/terrain.webp" width="786" height="690" loading="lazy" alt="App screen: terrain map from Europe to East Africa, with mountain ranges and rivers labelled."></div>
+    </section>
+    <p class="note">Screens from the app on 31 December 2026. War status is OSINT Live’s own assessment. Early reports can be wrong or disputed.</p>
+  </div>
+</main>
+
+<section class="end"><div class="wrap">
+  <h2>Be there when it launches</h2>
+  <p>We’ll email you when OSINT Live is on the App Store.</p>
+  <a class="btn" href="#join" id="back">Join the waiting list</a>
+</div></section>
+
+<footer><div class="wrap">
+  <p><a href="privacy.html">Privacy</a></p>
+  <p>Event data: <a href="https://www.gdeltproject.org/">The GDELT Project</a>. Globe images: NASA. Typeface: <a href="site/barlow-licence.txt">Barlow</a>.</p>
+</div></footer>
+<script src="site/join.js"></script>
+<script>document.getElementById('back').addEventListener('click',e=>{e.preventDefault();const i=document.getElementById('email');i.focus({preventScroll:true});scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})})</script>
+</body>
+</html>
