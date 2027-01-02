@@ -9,3 +9,7 @@ Daily data files for the OSINT Live app.
 Events and scores are worked out from data by [The GDELT Project](https://www.gdeltproject.org/). Linked articles belong to their publishers.
 
 `tools/` makes `events.json` and `tension.json`. See [tools/README.md](tools/README.md).
+
+## Waiting list page
+
+`index.html` and `privacy.html`, with their files in `site/`, are the waiting list page for the app. Before it goes live, set the Kit form number in `site/join.js`, and the name and contact address in `privacy.html`.
